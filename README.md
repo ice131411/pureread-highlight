@@ -10,4 +10,4 @@ Distraction-free reader mode, 4-color persistent web highlights, inline notes, a
 - **4-Color Highlighter & Notes (Free)**: Highlight any text and attach notes saved locally per URL
 - **Markdown Export (Pro)**: Export all highlights and notes with YAML frontmatter to `.md` or clipboard
 - **100% Local & Private**: Zero server uploads of your reading history or notes
-![Uploading cws-screenshot-1280x800.jpg…]()
+<img width="1280" height="800" alt="cws-screenshot-1280x800" src="https://github.com/user-attachments/assets/54a3ec24-8c4d-4a3f-b97b-2d2cd851c245" />
